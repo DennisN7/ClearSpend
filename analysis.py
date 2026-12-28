@@ -91,7 +91,7 @@ def summarise(df, flags):
     departments = total_by(df, "department")
     checks = []
     for name, (meaning, action) in ADVICE.items():
-        hit = flags[flags.reasons.str.split("; ").apply(lambda r: name in r).astype(bool)]
+        hit = flags[flags.reasons.map(lambda r: name in str(r)).astype(bool)]
         if len(hit):
             checks.append((name, len(hit), hit.amount_kes.sum(), meaning, action))
     return {
