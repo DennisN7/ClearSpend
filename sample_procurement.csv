@@ -1,0 +1,1001 @@
+transaction_id,date,supplier,department,category,invoice_number,amount_kes,approval_reference
+TRX-00001,2025-07-01,Karatasi Stationers,Finance & Administration,Office supplies,INV-10543,41400.0,APR-233090
+TRX-00002,2025-07-01,Digitech Nakuru Ltd,ICT,IT equipment,INV-10775,107800.0,APR-275251
+TRX-00003,2025-07-01,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10096,313300.0,
+TRX-00004,2025-07-01,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10974,228300.0,APR-881191
+TRX-00005,2025-07-02,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10929,67400.0,APR-368155
+TRX-00006,2025-07-02,Highland Hardware Co,Water Production,Pumps and spares,INV-10855,507300.0,APR-795830
+TRX-00007,2025-07-04,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10394,356300.0,APR-786716
+TRX-00008,2025-07-04,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10423,498300.0,APR-323464
+TRX-00009,2025-07-07,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10880,407600.0,APR-519488
+TRX-00010,2025-07-07,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10435,424500.0,APR-507256
+TRX-00011,2025-07-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10772,311300.0,APR-324593
+TRX-00012,2025-07-09,Highland Hardware Co,Water Production,Pumps and spares,INV-10034,349800.0,APR-460054
+TRX-00013,2025-07-09,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10778,66200.0,APR-947229
+TRX-00014,2025-07-09,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10945,203300.0,APR-948257
+TRX-00015,2025-07-10,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10561,439900.0,APR-460931
+TRX-00016,2025-07-10,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10707,71100.0,APR-399569
+TRX-00017,2025-07-10,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10524,334600.0,APR-850665
+TRX-00018,2025-07-11,Highland Hardware Co,Water Production,Pumps and spares,INV-10546,436500.0,APR-160280
+TRX-00019,2025-07-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10644,524300.0,APR-655901
+TRX-00020,2025-07-11,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10791,607500.0,APR-737975
+TRX-00021,2025-07-11,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10421,485400.0,APR-652946
+TRX-00022,2025-07-11,Jua Meter Technologies,Commercial Services,Water meters,INV-10978,707400.0,APR-358069
+TRX-00023,2025-07-14,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10614,290200.0,APR-852746
+TRX-00024,2025-07-14,Neema Office Mart,Finance & Administration,Office supplies,INV-10339,22200.0,APR-586450
+TRX-00025,2025-07-15,Jua Meter Technologies,Commercial Services,Water meters,INV-10647,436200.0,
+TRX-00026,2025-07-15,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10748,53900.0,APR-125463
+TRX-00027,2025-07-15,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10967,133800.0,APR-396048
+TRX-00028,2025-07-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10389,106100.0,APR-617652
+TRX-00029,2025-07-16,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10164,241800.0,APR-942285
+TRX-00030,2025-07-16,Highland Hardware Co,Water Production,Pumps and spares,INV-10479,375200.0,APR-503394
+TRX-00031,2025-07-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10574,187700.0,APR-195986
+TRX-00032,2025-07-16,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10112,361300.0,APR-461138
+TRX-00033,2025-07-16,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10212,173900.0,APR-579187
+TRX-00034,2025-07-17,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10862,89500.0,APR-175205
+TRX-00035,2025-07-17,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10822,251100.0,APR-219501
+TRX-00036,2025-07-17,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10090,143600.0,APR-641402
+TRX-00037,2025-07-18,Neema Office Mart,Finance & Administration,Office supplies,INV-10622,26200.0,APR-946315
+TRX-00038,2025-07-18,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10563,387500.0,APR-529883
+TRX-00039,2025-07-18,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10070,215400.0,APR-100466
+TRX-00040,2025-07-18,Highland Hardware Co,Water Production,Pumps and spares,INV-10001,295500.0,APR-408162
+TRX-00041,2025-07-21,Highland Hardware Co,Water Production,Pumps and spares,INV-10623,361100.0,APR-892481
+TRX-00042,2025-07-21,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10887,544000.0,APR-924422
+TRX-00043,2025-07-21,Karatasi Stationers,Finance & Administration,Office supplies,INV-10369,35400.0,APR-986204
+TRX-00044,2025-07-21,Jua Meter Technologies,Commercial Services,Water meters,INV-10729,88200.0,APR-857007
+TRX-00045,2025-07-21,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10879,380600.0,APR-799215
+TRX-00046,2025-07-22,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10592,369200.0,APR-891337
+TRX-00047,2025-07-22,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10082,133100.0,APR-868334
+TRX-00048,2025-07-22,Highland Hardware Co,Water Production,Pumps and spares,INV-10248,280900.0,APR-703853
+TRX-00049,2025-07-22,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10314,438000.0,APR-215645
+TRX-00050,2025-07-22,Highland Hardware Co,Water Production,Pumps and spares,INV-10247,308000.0,APR-954363
+TRX-00051,2025-07-23,Digitech Nakuru Ltd,ICT,IT equipment,INV-10947,111100.0,APR-524154
+TRX-00052,2025-07-23,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10890,388700.0,APR-159953
+TRX-00053,2025-07-23,Karatasi Stationers,Finance & Administration,Office supplies,INV-10169,47300.0,APR-971876
+TRX-00054,2025-07-23,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10762,421600.0,APR-790755
+TRX-00055,2025-07-23,Karatasi Stationers,Finance & Administration,Office supplies,INV-10837,20000.0,APR-328501
+TRX-00056,2025-07-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10931,262500.0,APR-980629
+TRX-00057,2025-07-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10957,210800.0,APR-949730
+TRX-00058,2025-07-24,Digitech Nakuru Ltd,ICT,IT equipment,INV-10150,148300.0,APR-121573
+TRX-00059,2025-07-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10494,92900.0,APR-561018
+TRX-00060,2025-07-24,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10693,220500.0,APR-624563
+TRX-00061,2025-07-24,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10556,215400.0,APR-876292
+TRX-00062,2025-07-24,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10325,71300.0,APR-803274
+TRX-00063,2025-07-25,Neema Office Mart,Finance & Administration,Office supplies,INV-10853,69700.0,APR-186894
+TRX-00064,2025-07-25,Karatasi Stationers,Finance & Administration,Office supplies,INV-10376,38700.0,APR-822476
+TRX-00065,2025-07-25,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10266,192700.0,APR-178278
+TRX-00066,2025-07-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10575,402800.0,APR-408920
+TRX-00067,2025-07-25,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10850,214100.0,APR-686118
+TRX-00068,2025-07-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10495,178400.0,APR-696631
+TRX-00069,2025-07-25,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10930,173800.0,APR-529374
+TRX-00070,2025-07-28,Karatasi Stationers,Finance & Administration,Office supplies,INV-10011,41200.0,APR-573006
+TRX-00071,2025-07-28,Karatasi Stationers,Finance & Administration,Office supplies,INV-10912,39900.0,APR-585271
+TRX-00072,2025-07-28,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10336,399300.0,APR-502154
+TRX-00073,2025-07-28,Jua Meter Technologies,Commercial Services,Water meters,INV-10557,215600.0,APR-180035
+TRX-00074,2025-07-29,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10329,235700.0,APR-788521
+TRX-00075,2025-07-30,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10740,416200.0,APR-865234
+TRX-00076,2025-07-31,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10826,292200.0,APR-796975
+TRX-00077,2025-07-31,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10907,337600.0,APR-290351
+TRX-00078,2025-07-31,Neema Office Mart,Finance & Administration,Office supplies,INV-10502,19200.0,APR-202617
+TRX-00079,2025-08-01,Digitech Nakuru Ltd,ICT,IT equipment,INV-10440,159400.0,APR-107543
+TRX-00080,2025-08-01,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10191,396700.0,APR-303335
+TRX-00081,2025-08-01,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10260,158800.0,APR-455710
+TRX-00082,2025-08-03,Jua Meter Technologies,Commercial Services,Water meters,INV-10495,178400.0,APR-696631
+TRX-00083,2025-08-04,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10804,441300.0,APR-521664
+TRX-00084,2025-08-04,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10475,366800.0,APR-690606
+TRX-00085,2025-08-04,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10126,397200.0,APR-249456
+TRX-00086,2025-08-04,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10776,494600.0,APR-594705
+TRX-00087,2025-08-05,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10877,422900.0,APR-138661
+TRX-00088,2025-08-05,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10102,236200.0,
+TRX-00089,2025-08-05,Digitech Nakuru Ltd,ICT,IT equipment,INV-10571,142400.0,APR-313781
+TRX-00090,2025-08-06,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10952,306600.0,APR-177001
+TRX-00091,2025-08-06,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10108,222900.0,APR-196662
+TRX-00092,2025-08-06,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10428,508300.0,APR-804537
+TRX-00093,2025-08-06,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10663,851900.0,APR-823389
+TRX-00094,2025-08-07,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10060,113000.0,APR-206412
+TRX-00095,2025-08-08,Karatasi Stationers,Finance & Administration,Office supplies,INV-10723,34200.0,APR-465186
+TRX-00096,2025-08-08,Jua Meter Technologies,Commercial Services,Water meters,INV-10358,219100.0,APR-574095
+TRX-00097,2025-08-08,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10908,436100.0,APR-185818
+TRX-00098,2025-08-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10225,23100.0,APR-495433
+TRX-00099,2025-08-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10641,44100.0,APR-393202
+TRX-00100,2025-08-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10564,432000.0,APR-786885
+TRX-00101,2025-08-11,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10371,303600.0,APR-902604
+TRX-00102,2025-08-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10179,64900.0,APR-611384
+TRX-00103,2025-08-11,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10917,252200.0,APR-566473
+TRX-00104,2025-08-12,Jua Meter Technologies,Commercial Services,Water meters,INV-10508,504200.0,APR-688356
+TRX-00105,2025-08-12,Digitech Nakuru Ltd,ICT,IT equipment,INV-10645,147400.0,APR-772057
+TRX-00106,2025-08-12,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10050,160300.0,APR-357827
+TRX-00107,2025-08-12,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10242,375700.0,APR-215373
+TRX-00108,2025-08-13,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10472,552700.0,APR-787908
+TRX-00109,2025-08-13,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10281,409300.0,APR-195352
+TRX-00110,2025-08-13,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10652,88200.0,APR-933563
+TRX-00111,2025-08-13,Jua Meter Technologies,Commercial Services,Water meters,INV-10744,128900.0,APR-675929
+TRX-00112,2025-08-14,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10377,325300.0,APR-634591
+TRX-00113,2025-08-14,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10876,296400.0,APR-585812
+TRX-00114,2025-08-14,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10579,351700.0,APR-599729
+TRX-00115,2025-08-14,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10312,306700.0,APR-379405
+TRX-00116,2025-08-14,Karatasi Stationers,Finance & Administration,Office supplies,INV-10802,45500.0,APR-118924
+TRX-00117,2025-08-15,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10755,493300.0,APR-591966
+TRX-00118,2025-08-15,Jua Meter Technologies,Commercial Services,Water meters,INV-10147,158800.0,APR-475856
+TRX-00119,2025-08-15,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10117,117900.0,APR-388976
+TRX-00120,2025-08-15,Neema Office Mart,Finance & Administration,Office supplies,INV-10875,23500.0,APR-720006
+TRX-00121,2025-08-15,Neema Office Mart,Finance & Administration,Office supplies,INV-10173,40300.0,APR-425765
+TRX-00122,2025-08-18,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10438,165700.0,APR-146549
+TRX-00123,2025-08-18,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10268,376500.0,
+TRX-00124,2025-08-18,Highland Hardware Co,Water Production,Pumps and spares,INV-10549,174800.0,APR-848931
+TRX-00125,2025-08-18,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10418,304400.0,APR-509252
+TRX-00126,2025-08-18,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10230,383100.0,APR-494939
+TRX-00127,2025-08-18,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10570,204200.0,APR-724472
+TRX-00128,2025-08-19,Karatasi Stationers,Finance & Administration,Office supplies,INV-10667,47000.0,APR-438771
+TRX-00129,2025-08-19,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10083,357500.0,APR-688185
+TRX-00130,2025-08-20,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10391,1729500.0,APR-492386
+TRX-00131,2025-08-20,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10417,73500.0,APR-237420
+TRX-00132,2025-08-20,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10315,292700.0,APR-975110
+TRX-00133,2025-08-20,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10049,284300.0,APR-796901
+TRX-00134,2025-08-20,Digitech Nakuru Ltd,ICT,IT equipment,INV-10251,97700.0,APR-999296
+TRX-00135,2025-08-20,Karatasi Stationers,Finance & Administration,Office supplies,INV-10419,46300.0,APR-496969
+TRX-00136,2025-08-20,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10028,315400.0,APR-355168
+TRX-00137,2025-08-21,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10889,146500.0,APR-743431
+TRX-00138,2025-08-21,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10774,348400.0,APR-583359
+TRX-00139,2025-08-21,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10611,198600.0,APR-273722
+TRX-00140,2025-08-21,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10426,300100.0,APR-780850
+TRX-00141,2025-08-22,Jua Meter Technologies,Commercial Services,Water meters,INV-10221,255500.0,APR-323527
+TRX-00142,2025-08-22,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10671,443200.0,APR-410924
+TRX-00143,2025-08-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10140,262600.0,APR-546930
+TRX-00144,2025-08-25,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10019,396500.0,APR-752593
+TRX-00145,2025-08-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10562,173600.0,APR-950503
+TRX-00146,2025-08-25,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10847,102700.0,APR-294013
+TRX-00147,2025-08-25,Neema Office Mart,Finance & Administration,Office supplies,INV-10630,42900.0,APR-922089
+TRX-00148,2025-08-25,Highland Hardware Co,Water Production,Pumps and spares,INV-10838,275700.0,APR-745818
+TRX-00149,2025-08-25,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10135,207500.0,APR-282772
+TRX-00150,2025-08-26,Highland Hardware Co,Water Production,Pumps and spares,INV-10399,238700.0,APR-765792
+TRX-00151,2025-08-26,Digitech Nakuru Ltd,ICT,IT equipment,INV-10261,180800.0,APR-434388
+TRX-00152,2025-08-26,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10217,491600.0,APR-277900
+TRX-00153,2025-08-26,Jua Meter Technologies,Commercial Services,Water meters,INV-10499,172500.0,APR-749375
+TRX-00154,2025-08-27,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10811,600500.0,APR-329787
+TRX-00155,2025-08-27,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10276,1497500.0,APR-652808
+TRX-00156,2025-08-27,Jua Meter Technologies,Commercial Services,Water meters,INV-10182,124700.0,APR-354385
+TRX-00157,2025-08-27,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10093,397900.0,APR-219048
+TRX-00158,2025-08-28,Highland Hardware Co,Water Production,Pumps and spares,INV-10275,457000.0,APR-675324
+TRX-00159,2025-08-28,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10152,277800.0,APR-701496
+TRX-00160,2025-08-28,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10628,479100.0,APR-606984
+TRX-00161,2025-08-29,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10047,192400.0,
+TRX-00162,2025-08-29,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10073,134400.0,APR-232177
+TRX-00163,2025-08-29,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10491,979000.0,APR-417925
+TRX-00164,2025-09-01,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10554,639800.0,APR-162224
+TRX-00165,2025-09-01,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10027,381600.0,APR-789302
+TRX-00166,2025-09-01,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10317,137100.0,APR-290594
+TRX-00167,2025-09-01,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10801,311600.0,APR-355240
+TRX-00168,2025-09-02,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10262,238700.0,APR-491758
+TRX-00169,2025-09-02,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10909,337900.0,APR-977714
+TRX-00170,2025-09-02,Highland Hardware Co,Water Production,Pumps and spares,INV-10365,378000.0,APR-471298
+TRX-00171,2025-09-02,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10229,439900.0,APR-428946
+TRX-00172,2025-09-02,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10834,487300.0,APR-450540
+TRX-00173,2025-09-02,Digitech Nakuru Ltd,ICT,IT equipment,INV-10639,170000.0,APR-944011
+TRX-00174,2025-09-02,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10195,373700.0,APR-827192
+TRX-00175,2025-09-03,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10081,502000.0,APR-257811
+TRX-00176,2025-09-03,Jua Meter Technologies,Commercial Services,Water meters,INV-10720,252200.0,APR-285645
+TRX-00177,2025-09-04,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10194,298300.0,APR-388660
+TRX-00178,2025-09-04,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10227,352900.0,APR-409019
+TRX-00179,2025-09-04,Karatasi Stationers,Finance & Administration,Office supplies,INV-10346,19600.0,APR-295224
+TRX-00180,2025-09-04,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10746,264100.0,APR-249177
+TRX-00181,2025-09-04,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10851,373000.0,APR-758463
+TRX-00182,2025-09-05,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10497,286200.0,APR-390938
+TRX-00183,2025-09-05,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10675,249800.0,APR-653638
+TRX-00184,2025-09-05,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10318,222000.0,APR-155148
+TRX-00185,2025-09-05,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10840,415500.0,APR-671986
+TRX-00186,2025-09-05,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10616,134600.0,APR-969764
+TRX-00187,2025-09-05,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10283,167300.0,APR-141684
+TRX-00188,2025-09-08,Highland Hardware Co,Water Production,Pumps and spares,INV-10759,411900.0,APR-589508
+TRX-00189,2025-09-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10601,372000.0,APR-818671
+TRX-00190,2025-09-08,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10368,177000.0,APR-865467
+TRX-00191,2025-09-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10891,23500.0,APR-168974
+TRX-00192,2025-09-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10594,239200.0,APR-271488
+TRX-00193,2025-09-08,Karatasi Stationers,Finance & Administration,Office supplies,INV-10914,38500.0,APR-983191
+TRX-00194,2025-09-09,Digitech Nakuru Ltd,ICT,IT equipment,INV-10654,126900.0,APR-641796
+TRX-00195,2025-09-09,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10051,666400.0,APR-238567
+TRX-00196,2025-09-09,Highland Hardware Co,Water Production,Pumps and spares,INV-10249,464600.0,APR-257915
+TRX-00197,2025-09-09,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10963,414300.0,APR-506064
+TRX-00198,2025-09-09,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10351,251700.0,APR-377257
+TRX-00199,2025-09-10,Highland Hardware Co,Water Production,Pumps and spares,INV-10395,266300.0,APR-272287
+TRX-00200,2025-09-10,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10157,109700.0,APR-473411
+TRX-00201,2025-09-10,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10515,281400.0,APR-335706
+TRX-00202,2025-09-11,Neema Office Mart,Finance & Administration,Office supplies,INV-10955,37400.0,APR-183229
+TRX-00203,2025-09-11,Karatasi Stationers,Finance & Administration,Office supplies,INV-10467,50100.0,APR-780983
+TRX-00204,2025-09-11,Digitech Nakuru Ltd,ICT,IT equipment,INV-10656,157200.0,APR-505980
+TRX-00205,2025-09-11,Highland Hardware Co,Water Production,Pumps and spares,INV-10747,242200.0,APR-476644
+TRX-00206,2025-09-11,Neema Office Mart,Finance & Administration,Office supplies,INV-10980,30000.0,APR-716722
+TRX-00207,2025-09-11,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10313,285600.0,APR-899251
+TRX-00208,2025-09-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10597,278500.0,APR-585493
+TRX-00209,2025-09-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10392,363100.0,APR-936614
+TRX-00210,2025-09-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10844,721300.0,APR-842472
+TRX-00211,2025-09-12,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10582,442700.0,APR-771593
+TRX-00212,2025-09-12,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10531,93700.0,APR-184224
+TRX-00213,2025-09-12,Jua Meter Technologies,Commercial Services,Water meters,INV-10859,192400.0,APR-771029
+TRX-00214,2025-09-12,Karatasi Stationers,Finance & Administration,Office supplies,INV-10360,25700.0,APR-575687
+TRX-00215,2025-09-12,Neema Office Mart,Finance & Administration,Office supplies,INV-10161,24400.0,APR-530674
+TRX-00216,2025-09-13,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10491,979000.0,APR-417925
+TRX-00217,2025-09-15,Karatasi Stationers,Finance & Administration,Office supplies,INV-10676,24700.0,APR-840641
+TRX-00218,2025-09-15,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10823,143500.0,APR-981317
+TRX-00219,2025-09-16,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10270,367200.0,APR-672754
+TRX-00220,2025-09-17,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10246,219600.0,APR-772047
+TRX-00221,2025-09-17,Karatasi Stationers,Finance & Administration,Office supplies,INV-10100,22800.0,APR-627193
+TRX-00222,2025-09-17,Neema Office Mart,Finance & Administration,Office supplies,INV-10815,35000.0,APR-256952
+TRX-00223,2025-09-17,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10349,398800.0,APR-195002
+TRX-00224,2025-09-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10213,98700.0,APR-770682
+TRX-00225,2025-09-18,Digitech Nakuru Ltd,ICT,IT equipment,INV-10606,392500.0,APR-909485
+TRX-00226,2025-09-18,Jua Meter Technologies,Commercial Services,Water meters,INV-10580,236900.0,APR-813042
+TRX-00227,2025-09-18,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10067,290200.0,APR-612877
+TRX-00228,2025-09-18,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10754,50200.0,APR-831263
+TRX-00229,2025-09-18,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10079,95500.0,APR-287541
+TRX-00230,2025-09-19,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10722,268400.0,APR-751610
+TRX-00231,2025-09-19,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10361,567600.0,APR-317413
+TRX-00232,2025-09-19,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10685,271500.0,APR-856625
+TRX-00233,2025-09-19,Digitech Nakuru Ltd,ICT,IT equipment,INV-10240,169000.0,APR-161822
+TRX-00234,2025-09-22,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10375,191600.0,APR-444387
+TRX-00235,2025-09-22,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10196,493300.0,APR-749715
+TRX-00236,2025-09-22,Digitech Nakuru Ltd,ICT,IT equipment,INV-10278,148200.0,APR-872434
+TRX-00237,2025-09-22,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10670,302100.0,APR-938640
+TRX-00238,2025-09-23,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10664,155600.0,APR-699446
+TRX-00239,2025-09-23,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10848,350400.0,APR-224855
+TRX-00240,2025-09-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10559,206100.0,APR-791129
+TRX-00241,2025-09-24,Neema Office Mart,Finance & Administration,Office supplies,INV-10613,50100.0,APR-195175
+TRX-00242,2025-09-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10841,99000.0,
+TRX-00243,2025-09-24,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10682,239200.0,APR-160496
+TRX-00244,2025-09-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10185,88500.0,APR-144205
+TRX-00245,2025-09-25,Highland Hardware Co,Water Production,Pumps and spares,INV-10983,330700.0,APR-322454
+TRX-00246,2025-09-25,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10643,398500.0,APR-885618
+TRX-00247,2025-09-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10141,138300.0,APR-968873
+TRX-00248,2025-09-26,Karatasi Stationers,Finance & Administration,Office supplies,INV-10849,80800.0,APR-894527
+TRX-00249,2025-09-26,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10901,180900.0,APR-294618
+TRX-00250,2025-09-26,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10145,117500.0,APR-756474
+TRX-00251,2025-09-26,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10799,43300.0,APR-110068
+TRX-00252,2025-09-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10105,211100.0,APR-408031
+TRX-00253,2025-09-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10039,114900.0,APR-921403
+TRX-00254,2025-09-29,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10807,222000.0,APR-922617
+TRX-00255,2025-09-29,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10332,118400.0,APR-356087
+TRX-00256,2025-09-30,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10298,54000.0,APR-311856
+TRX-00257,2025-09-30,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10353,379900.0,APR-240760
+TRX-00258,2025-09-30,Digitech Nakuru Ltd,ICT,IT equipment,INV-10857,112200.0,APR-693382
+TRX-00259,2025-10-01,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10794,319300.0,APR-527460
+TRX-00260,2025-10-01,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10750,350100.0,APR-777744
+TRX-00261,2025-10-01,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10697,269100.0,APR-560028
+TRX-00262,2025-10-01,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10625,225200.0,APR-385423
+TRX-00263,2025-10-02,Digitech Nakuru Ltd,ICT,IT equipment,INV-10578,102000.0,APR-553554
+TRX-00264,2025-10-02,Karatasi Stationers,Finance & Administration,Office supplies,INV-10501,43300.0,APR-928859
+TRX-00265,2025-10-03,Neema Office Mart,Finance & Administration,Office supplies,INV-10651,65300.0,APR-936172
+TRX-00266,2025-10-03,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10326,159300.0,APR-238178
+TRX-00267,2025-10-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10813,382700.0,APR-460411
+TRX-00268,2025-10-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10449,478800.0,APR-419695
+TRX-00269,2025-10-03,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10565,207700.0,APR-476716
+TRX-00270,2025-10-06,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10271,275900.0,APR-346720
+TRX-00271,2025-10-06,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10856,1085000.0,APR-299756
+TRX-00272,2025-10-06,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10452,98500.0,APR-486284
+TRX-00273,2025-10-06,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10610,326300.0,APR-804493
+TRX-00274,2025-10-06,Highland Hardware Co,Water Production,Pumps and spares,INV-10106,294900.0,APR-649435
+TRX-00275,2025-10-06,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10835,243700.0,APR-873711
+TRX-00276,2025-10-07,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10982,139000.0,APR-224458
+TRX-00277,2025-10-07,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10758,510200.0,APR-434539
+TRX-00278,2025-10-07,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10139,365800.0,APR-244529
+TRX-00279,2025-10-07,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10074,383100.0,APR-509313
+TRX-00280,2025-10-08,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10272,331300.0,APR-562079
+TRX-00281,2025-10-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10464,375400.0,APR-476384
+TRX-00282,2025-10-08,Karatasi Stationers,Finance & Administration,Office supplies,INV-10938,28900.0,APR-184806
+TRX-00283,2025-10-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10765,350600.0,APR-961517
+TRX-00284,2025-10-08,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10463,229100.0,APR-129528
+TRX-00285,2025-10-08,Highland Hardware Co,Water Production,Pumps and spares,INV-10372,413300.0,APR-158452
+TRX-00286,2025-10-09,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10200,61400.0,APR-561337
+TRX-00287,2025-10-10,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10006,131300.0,APR-155856
+TRX-00288,2025-10-10,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10205,249800.0,APR-820979
+TRX-00289,2025-10-10,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10868,406100.0,APR-438178
+TRX-00290,2025-10-13,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10730,269100.0,APR-296939
+TRX-00291,2025-10-13,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10642,509700.0,APR-723493
+TRX-00292,2025-10-13,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10653,543100.0,APR-749897
+TRX-00293,2025-10-13,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10149,798700.0,APR-373416
+TRX-00294,2025-10-14,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10087,247900.0,APR-761251
+TRX-00295,2025-10-14,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10900,331700.0,APR-275526
+TRX-00296,2025-10-14,Highland Hardware Co,Water Production,Pumps and spares,INV-10679,2866500.0,APR-893454
+TRX-00297,2025-10-14,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10518,613100.0,
+TRX-00298,2025-10-14,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10751,379900.0,APR-711230
+TRX-00299,2025-10-14,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10544,259800.0,APR-257083
+TRX-00300,2025-10-14,Digitech Nakuru Ltd,ICT,IT equipment,INV-10044,135500.0,APR-515598
+TRX-00301,2025-10-15,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10640,205900.0,APR-588977
+TRX-00302,2025-10-15,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10533,286600.0,APR-974862
+TRX-00303,2025-10-16,Jua Meter Technologies,Commercial Services,Water meters,INV-10923,337800.0,APR-410982
+TRX-00304,2025-10-16,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10307,438700.0,APR-468581
+TRX-00305,2025-10-16,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10513,197400.0,APR-154567
+TRX-00306,2025-10-16,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10892,222500.0,APR-256551
+TRX-00307,2025-10-16,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10058,447400.0,APR-101122
+TRX-00308,2025-10-16,Highland Hardware Co,Water Production,Pumps and spares,INV-10583,606600.0,APR-396806
+TRX-00309,2025-10-16,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10573,250300.0,APR-342587
+TRX-00310,2025-10-16,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10608,117900.0,APR-853574
+TRX-00311,2025-10-17,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10535,160900.0,APR-135571
+TRX-00312,2025-10-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10786,116400.0,APR-466811
+TRX-00313,2025-10-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10665,81600.0,APR-575205
+TRX-00314,2025-10-17,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10922,551500.0,APR-203351
+TRX-00315,2025-10-17,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10175,446900.0,APR-968835
+TRX-00316,2025-10-17,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10968,330400.0,APR-941437
+TRX-00317,2025-10-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10718,146300.0,APR-291816
+TRX-00318,2025-10-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10101,159700.0,APR-903106
+TRX-00319,2025-10-20,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10450,321500.0,APR-687776
+TRX-00320,2025-10-20,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10577,270600.0,APR-974027
+TRX-00321,2025-10-20,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10393,63300.0,APR-558343
+TRX-00322,2025-10-21,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10222,76400.0,APR-214548
+TRX-00323,2025-10-21,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10551,328700.0,APR-186276
+TRX-00324,2025-10-21,Highland Hardware Co,Water Production,Pumps and spares,INV-10069,247600.0,APR-559026
+TRX-00325,2025-10-21,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10821,418700.0,APR-594058
+TRX-00326,2025-10-21,Neema Office Mart,Finance & Administration,Office supplies,INV-10691,34900.0,APR-209394
+TRX-00327,2025-10-21,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10928,483800.0,APR-608784
+TRX-00328,2025-10-21,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10473,223100.0,APR-936317
+TRX-00329,2025-10-23,Digitech Nakuru Ltd,ICT,IT equipment,INV-10852,201300.0,APR-114631
+TRX-00330,2025-10-23,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10414,2885500.0,APR-820863
+TRX-00331,2025-10-23,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10636,127800.0,APR-567622
+TRX-00332,2025-10-23,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10768,383500.0,APR-193825
+TRX-00333,2025-10-23,Highland Hardware Co,Water Production,Pumps and spares,INV-10040,407900.0,APR-118813
+TRX-00334,2025-10-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10364,116300.0,APR-592554
+TRX-00335,2025-10-27,Neema Office Mart,Finance & Administration,Office supplies,INV-10023,30700.0,APR-759758
+TRX-00336,2025-10-27,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10429,133200.0,APR-322409
+TRX-00337,2025-10-27,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10424,312300.0,APR-105276
+TRX-00338,2025-10-28,Jua Meter Technologies,Commercial Services,Water meters,INV-10504,164600.0,APR-419648
+TRX-00339,2025-10-28,Digitech Nakuru Ltd,ICT,IT equipment,INV-10115,134000.0,APR-548775
+TRX-00340,2025-10-28,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10422,216500.0,APR-471986
+TRX-00341,2025-10-28,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10567,421700.0,APR-374932
+TRX-00342,2025-10-28,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10953,331800.0,APR-817701
+TRX-00343,2025-10-28,Neema Office Mart,Finance & Administration,Office supplies,INV-10218,36400.0,APR-754885
+TRX-00344,2025-10-28,Jua Meter Technologies,Commercial Services,Water meters,INV-10745,360200.0,APR-817548
+TRX-00345,2025-10-28,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10466,435100.0,APR-303356
+TRX-00346,2025-10-29,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10605,164900.0,APR-263973
+TRX-00347,2025-10-29,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10516,210600.0,APR-723500
+TRX-00348,2025-10-29,Highland Hardware Co,Water Production,Pumps and spares,INV-10873,496000.0,APR-508760
+TRX-00349,2025-10-30,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10715,331800.0,APR-344840
+TRX-00350,2025-10-30,Highland Hardware Co,Water Production,Pumps and spares,INV-10498,269800.0,APR-523894
+TRX-00351,2025-10-30,Digitech Nakuru Ltd,ICT,IT equipment,INV-10742,211600.0,APR-998404
+TRX-00352,2025-10-30,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10493,388600.0,
+TRX-00353,2025-10-30,Karatasi Stationers,Finance & Administration,Office supplies,INV-10413,37700.0,APR-861128
+TRX-00354,2025-10-30,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10884,153100.0,APR-370701
+TRX-00355,2025-10-30,Jua Meter Technologies,Commercial Services,Water meters,INV-10960,249200.0,APR-572200
+TRX-00356,2025-10-31,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10962,482300.0,
+TRX-00357,2025-10-31,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10411,191400.0,APR-164119
+TRX-00358,2025-10-31,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10637,103000.0,APR-324843
+TRX-00359,2025-11-02,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10953-A,331800.0,APR-817701
+TRX-00360,2025-11-03,Karatasi Stationers,Finance & Administration,Office supplies,INV-10672,77500.0,APR-359697
+TRX-00361,2025-11-03,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10156,380500.0,APR-187129
+TRX-00362,2025-11-03,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10894,124900.0,APR-764308
+TRX-00363,2025-11-03,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10253,296300.0,APR-104810
+TRX-00364,2025-11-03,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10453,182400.0,APR-135081
+TRX-00365,2025-11-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10012,491600.0,APR-259511
+TRX-00366,2025-11-04,Jua Meter Technologies,Commercial Services,Water meters,INV-10600,338200.0,APR-691599
+TRX-00367,2025-11-04,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10586,414300.0,APR-979041
+TRX-00368,2025-11-04,Jua Meter Technologies,Commercial Services,Water meters,INV-10125,236800.0,APR-578929
+TRX-00369,2025-11-04,Digitech Nakuru Ltd,ICT,IT equipment,INV-10427,98000.0,APR-764216
+TRX-00370,2025-11-04,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10916,320100.0,APR-314174
+TRX-00371,2025-11-05,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10705,420800.0,APR-821007
+TRX-00372,2025-11-05,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10566,110000.0,APR-485172
+TRX-00373,2025-11-05,Highland Hardware Co,Water Production,Pumps and spares,INV-10485,405700.0,APR-609210
+TRX-00374,2025-11-05,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10356,100800.0,APR-674918
+TRX-00375,2025-11-05,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10124,337100.0,APR-973211
+TRX-00376,2025-11-05,Highland Hardware Co,Water Production,Pumps and spares,INV-10669,557100.0,APR-415902
+TRX-00377,2025-11-05,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10468,270800.0,APR-818962
+TRX-00378,2025-11-06,Neema Office Mart,Finance & Administration,Office supplies,INV-10757,33100.0,APR-544843
+TRX-00379,2025-11-06,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10741,386800.0,APR-711536
+TRX-00380,2025-11-06,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10416,223800.0,APR-354536
+TRX-00381,2025-11-06,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10293,788100.0,APR-163932
+TRX-00382,2025-11-06,Highland Hardware Co,Water Production,Pumps and spares,INV-10885,297300.0,APR-211408
+TRX-00383,2025-11-07,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10696,71400.0,
+TRX-00384,2025-11-10,Karatasi Stationers,Finance & Administration,Office supplies,INV-10451,44100.0,APR-867359
+TRX-00385,2025-11-11,Neema Office Mart,Finance & Administration,Office supplies,INV-10895,35600.0,APR-103927
+TRX-00386,2025-11-11,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10795,180300.0,APR-727553
+TRX-00387,2025-11-12,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10063,485500.0,APR-391371
+TRX-00388,2025-11-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10403,230100.0,APR-257326
+TRX-00389,2025-11-12,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10761,406600.0,APR-628648
+TRX-00390,2025-11-13,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10484,449400.0,APR-790104
+TRX-00391,2025-11-14,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10425,72200.0,APR-577396
+TRX-00392,2025-11-14,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10256,61100.0,APR-851612
+TRX-00393,2025-11-14,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10635,403500.0,APR-111157
+TRX-00394,2025-11-17,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10596,121600.0,APR-105758
+TRX-00395,2025-11-18,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10465,69000.0,APR-405106
+TRX-00396,2025-11-18,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10484-A,449400.0,APR-790104
+TRX-00397,2025-11-18,Karatasi Stationers,Finance & Administration,Office supplies,INV-10178,36200.0,APR-425438
+TRX-00398,2025-11-18,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10214,94600.0,APR-202055
+TRX-00399,2025-11-19,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10698,95200.0,APR-311629
+TRX-00400,2025-11-19,Jua Meter Technologies,Commercial Services,Water meters,INV-10144,312500.0,APR-829865
+TRX-00401,2025-11-19,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10861,160700.0,APR-911691
+TRX-00402,2025-11-20,Neema Office Mart,Finance & Administration,Office supplies,INV-10713,34800.0,APR-903613
+TRX-00403,2025-11-20,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10701,228100.0,APR-883659
+TRX-00404,2025-11-20,Digitech Nakuru Ltd,ICT,IT equipment,INV-10018,147100.0,APR-462825
+TRX-00405,2025-11-20,Highland Hardware Co,Water Production,Pumps and spares,INV-10782,491600.0,APR-881640
+TRX-00406,2025-11-20,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10447,323200.0,APR-280164
+TRX-00407,2025-11-20,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10228,374300.0,APR-316834
+TRX-00408,2025-11-22,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10447,323200.0,APR-280164
+TRX-00409,2025-11-23,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10596,121600.0,APR-105758
+TRX-00410,2025-11-24,Highland Hardware Co,Water Production,Pumps and spares,INV-10496,378600.0,APR-332868
+TRX-00411,2025-11-24,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10273,204000.0,APR-302220
+TRX-00412,2025-11-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10052,77400.0,APR-360674
+TRX-00413,2025-11-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10243,231300.0,APR-839974
+TRX-00414,2025-11-25,Neema Office Mart,Finance & Administration,Office supplies,INV-10882,20200.0,APR-160683
+TRX-00415,2025-11-25,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10599,466900.0,APR-624679
+TRX-00416,2025-11-25,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10021,242200.0,APR-517930
+TRX-00417,2025-11-26,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10660,331300.0,APR-948253
+TRX-00418,2025-11-26,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10309,283000.0,APR-498305
+TRX-00419,2025-11-26,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10684,546500.0,APR-786399
+TRX-00420,2025-11-26,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10366,69300.0,APR-774255
+TRX-00421,2025-11-26,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10343,162000.0,APR-563176
+TRX-00422,2025-11-26,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10238,592200.0,APR-611350
+TRX-00423,2025-11-27,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10711,57600.0,APR-251144
+TRX-00424,2025-11-27,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10444,300900.0,APR-396275
+TRX-00425,2025-11-27,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10265,304400.0,APR-463018
+TRX-00426,2025-11-27,Neema Office Mart,Finance & Administration,Office supplies,INV-10295,38600.0,APR-887984
+TRX-00427,2025-11-27,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10352,194000.0,APR-783677
+TRX-00428,2025-11-28,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10585,921800.0,APR-583693
+TRX-00429,2025-12-01,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10940,399700.0,APR-181154
+TRX-00430,2025-12-02,Jua Meter Technologies,Commercial Services,Water meters,INV-10709,225400.0,APR-600836
+TRX-00431,2025-12-02,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10211,385400.0,APR-830909
+TRX-00432,2025-12-02,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10367,95400.0,APR-487081
+TRX-00433,2025-12-02,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10285,207600.0,APR-377810
+TRX-00434,2025-12-02,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10057,381100.0,APR-596965
+TRX-00435,2025-12-03,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10560,826900.0,APR-815972
+TRX-00436,2025-12-03,Highland Hardware Co,Water Production,Pumps and spares,INV-10521,493100.0,APR-728485
+TRX-00437,2025-12-03,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10160,489800.0,APR-487968
+TRX-00438,2025-12-04,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10766,229100.0,APR-773010
+TRX-00439,2025-12-04,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10254,282500.0,APR-489263
+TRX-00440,2025-12-05,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10337,127600.0,APR-397591
+TRX-00441,2025-12-05,Jua Meter Technologies,Commercial Services,Water meters,INV-10209,336200.0,APR-696275
+TRX-00442,2025-12-05,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10832,312000.0,APR-415499
+TRX-00443,2025-12-05,Karatasi Stationers,Finance & Administration,Office supplies,INV-10661,31300.0,APR-570138
+TRX-00444,2025-12-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10120,389200.0,APR-441141
+TRX-00445,2025-12-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10760,75400.0,APR-320820
+TRX-00446,2025-12-08,Karatasi Stationers,Finance & Administration,Office supplies,INV-10022,39400.0,APR-213226
+TRX-00447,2025-12-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10784,494500.0,APR-484774
+TRX-00448,2025-12-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10385,24100.0,APR-679607
+TRX-00449,2025-12-09,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10338,358600.0,APR-768614
+TRX-00450,2025-12-09,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10038,214400.0,APR-828229
+TRX-00451,2025-12-10,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10155,123200.0,APR-543036
+TRX-00452,2025-12-10,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10655,231600.0,APR-400922
+TRX-00453,2025-12-10,Neema Office Mart,Finance & Administration,Office supplies,INV-10526,26500.0,APR-572230
+TRX-00454,2025-12-10,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10946,117800.0,APR-929988
+TRX-00455,2025-12-10,Jua Meter Technologies,Commercial Services,Water meters,INV-10842,182400.0,APR-383151
+TRX-00456,2025-12-10,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10690,494400.0,APR-458779
+TRX-00457,2025-12-11,Jua Meter Technologies,Commercial Services,Water meters,INV-10959,176600.0,APR-430018
+TRX-00458,2025-12-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10460,375700.0,APR-166102
+TRX-00459,2025-12-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10410,73000.0,APR-871884
+TRX-00460,2025-12-12,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10052,77400.0,APR-360674
+TRX-00461,2025-12-12,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10048,157500.0,APR-311070
+TRX-00462,2025-12-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10291,546400.0,APR-832777
+TRX-00463,2025-12-12,Highland Hardware Co,Water Production,Pumps and spares,INV-10683,387000.0,APR-934253
+TRX-00464,2025-12-12,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10390,324600.0,APR-472536
+TRX-00465,2025-12-15,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10662,236100.0,APR-778113
+TRX-00466,2025-12-16,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10448,296600.0,APR-435444
+TRX-00467,2025-12-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10941,82000.0,APR-417470
+TRX-00468,2025-12-16,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10756,342600.0,APR-843768
+TRX-00469,2025-12-16,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10154,240800.0,APR-570025
+TRX-00470,2025-12-16,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10010,213200.0,APR-693955
+TRX-00471,2025-12-16,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10062,468500.0,
+TRX-00472,2025-12-16,Neema Office Mart,Finance & Administration,Office supplies,INV-10624,18400.0,APR-477788
+TRX-00473,2025-12-16,Highland Hardware Co,Water Production,Pumps and spares,INV-10236,329700.0,APR-173038
+TRX-00474,2025-12-16,Neema Office Mart,Finance & Administration,Office supplies,INV-10109,23000.0,APR-279251
+TRX-00475,2025-12-17,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10825,226300.0,APR-162830
+TRX-00476,2025-12-17,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10269,449700.0,APR-360486
+TRX-00477,2025-12-17,Karatasi Stationers,Finance & Administration,Office supplies,INV-10136,38200.0,APR-104925
+TRX-00478,2025-12-17,Jua Meter Technologies,Commercial Services,Water meters,INV-10689,320200.0,APR-610255
+TRX-00479,2025-12-18,Karatasi Stationers,Finance & Administration,Office supplies,INV-10812,35500.0,APR-685730
+TRX-00480,2025-12-18,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10777,163300.0,APR-468442
+TRX-00481,2025-12-18,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10113,462200.0,APR-924184
+TRX-00482,2025-12-18,Jua Meter Technologies,Commercial Services,Water meters,INV-10581,158500.0,APR-903286
+TRX-00483,2025-12-18,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10704,497200.0,APR-903235
+TRX-00484,2025-12-19,Jua Meter Technologies,Commercial Services,Water meters,INV-10302,300300.0,APR-149688
+TRX-00485,2025-12-19,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10692,500100.0,APR-836050
+TRX-00486,2025-12-19,Neema Office Mart,Finance & Administration,Office supplies,INV-10401,23100.0,APR-558846
+TRX-00487,2025-12-21,Highland Hardware Co,Water Production,Pumps and spares,INV-10236-A,329700.0,APR-173038
+TRX-00488,2025-12-22,Jua Meter Technologies,Commercial Services,Water meters,INV-10471,319600.0,APR-905953
+TRX-00489,2025-12-22,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10734,287200.0,APR-183284
+TRX-00490,2025-12-22,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10408,434200.0,APR-185525
+TRX-00491,2025-12-22,Neema Office Mart,Finance & Administration,Office supplies,INV-10201,39700.0,APR-479589
+TRX-00492,2025-12-22,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10870,69600.0,APR-786187
+TRX-00493,2025-12-22,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10382,53800.0,APR-423699
+TRX-00494,2025-12-23,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10969,230400.0,APR-710147
+TRX-00495,2025-12-23,Highland Hardware Co,Water Production,Pumps and spares,INV-10384,362700.0,APR-392854
+TRX-00496,2025-12-23,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10263,263500.0,APR-875632
+TRX-00497,2025-12-23,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10979,331800.0,APR-565724
+TRX-00498,2025-12-23,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10224,187200.0,
+TRX-00499,2025-12-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10398,501100.0,APR-551589
+TRX-00500,2025-12-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10486,248400.0,APR-841520
+TRX-00501,2025-12-24,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10886,379300.0,APR-867099
+TRX-00502,2025-12-24,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10951,187100.0,APR-881247
+TRX-00503,2025-12-25,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10458,104500.0,APR-200584
+TRX-00504,2025-12-25,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10943,360600.0,APR-969666
+TRX-00505,2025-12-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10511,110300.0,APR-222823
+TRX-00506,2025-12-26,Neema Office Mart,Finance & Administration,Office supplies,INV-10687,32700.0,APR-825234
+TRX-00507,2025-12-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10666,83200.0,APR-795604
+TRX-00508,2025-12-26,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10897,304000.0,APR-256399
+TRX-00509,2025-12-30,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10340,466000.0,
+TRX-00510,2025-12-30,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10431,78900.0,APR-984792
+TRX-00511,2025-12-31,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10483,286700.0,APR-475968
+TRX-00512,2025-12-31,Highland Hardware Co,Water Production,Pumps and spares,INV-10708,384400.0,APR-991784
+TRX-00513,2025-12-31,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10286,632400.0,APR-554748
+TRX-00514,2026-01-01,Karatasi Stationers,Finance & Administration,Office supplies,INV-10151,53100.0,APR-621770
+TRX-00515,2026-01-01,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10878,902600.0,APR-606308
+TRX-00516,2026-01-02,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10436,269800.0,APR-236173
+TRX-00517,2026-01-05,Neema Office Mart,Finance & Administration,Office supplies,INV-10296,33900.0,APR-649054
+TRX-00518,2026-01-05,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10733,370400.0,APR-333767
+TRX-00519,2026-01-05,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10918,275000.0,APR-503671
+TRX-00520,2026-01-06,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10459,357700.0,APR-579924
+TRX-00521,2026-01-06,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10199,240000.0,APR-557373
+TRX-00522,2026-01-06,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10033,293800.0,APR-590026
+TRX-00523,2026-01-07,Digitech Nakuru Ltd,ICT,IT equipment,INV-10519,110800.0,APR-920664
+TRX-00524,2026-01-07,Karatasi Stationers,Finance & Administration,Office supplies,INV-10103,33800.0,APR-686389
+TRX-00525,2026-01-07,Digitech Nakuru Ltd,ICT,IT equipment,INV-10749,189700.0,APR-354280
+TRX-00526,2026-01-07,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10094,377600.0,APR-383274
+TRX-00527,2026-01-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10604,29000.0,APR-885687
+TRX-00528,2026-01-08,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10587,369000.0,APR-160636
+TRX-00529,2026-01-08,Jua Meter Technologies,Commercial Services,Water meters,INV-10906,189900.0,APR-935413
+TRX-00530,2026-01-08,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10129,479100.0,APR-263320
+TRX-00531,2026-01-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10830,2449500.0,APR-792403
+TRX-00532,2026-01-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10725,442000.0,APR-493127
+TRX-00533,2026-01-08,Neema Office Mart,Finance & Administration,Office supplies,INV-10320,29100.0,APR-176522
+TRX-00534,2026-01-09,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10445,79900.0,APR-978873
+TRX-00535,2026-01-09,Jua Meter Technologies,Commercial Services,Water meters,INV-10469,963000.0,APR-129999
+TRX-00536,2026-01-12,Karatasi Stationers,Finance & Administration,Office supplies,INV-10936,40700.0,APR-391443
+TRX-00537,2026-01-12,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10827,436000.0,APR-782341
+TRX-00538,2026-01-12,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10167,82300.0,APR-924169
+TRX-00539,2026-01-12,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10517,98100.0,APR-794673
+TRX-00540,2026-01-13,Highland Hardware Co,Water Production,Pumps and spares,INV-10738,224800.0,APR-513349
+TRX-00541,2026-01-13,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10632,452300.0,APR-562600
+TRX-00542,2026-01-13,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10737,263900.0,APR-941461
+TRX-00543,2026-01-13,Neema Office Mart,Finance & Administration,Office supplies,INV-10584,24700.0,APR-549465
+TRX-00544,2026-01-14,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10030,83600.0,APR-731251
+TRX-00545,2026-01-14,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10810,345200.0,APR-388409
+TRX-00546,2026-01-14,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10420,85300.0,APR-483151
+TRX-00547,2026-01-14,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10514,297500.0,APR-269317
+TRX-00548,2026-01-15,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10163,404300.0,APR-449836
+TRX-00549,2026-01-15,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10860,46400.0,APR-927177
+TRX-00550,2026-01-15,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10076,286100.0,APR-394562
+TRX-00551,2026-01-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10396,157700.0,APR-160034
+TRX-00552,2026-01-16,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10819,179300.0,APR-244304
+TRX-00553,2026-01-19,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10935,420700.0,APR-474755
+TRX-00554,2026-01-19,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10454,1141800.0,APR-710604
+TRX-00555,2026-01-19,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10370,119700.0,APR-119040
+TRX-00556,2026-01-19,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10792,292600.0,APR-208716
+TRX-00557,2026-01-20,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10770,485000.0,APR-937639
+TRX-00558,2026-01-20,Neema Office Mart,Finance & Administration,Office supplies,INV-10553,20100.0,APR-392362
+TRX-00559,2026-01-21,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10523,381500.0,APR-213907
+TRX-00560,2026-01-21,Digitech Nakuru Ltd,ICT,IT equipment,INV-10921,104700.0,APR-808021
+TRX-00561,2026-01-21,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10134,577100.0,APR-123879
+TRX-00562,2026-01-21,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10128,403400.0,
+TRX-00563,2026-01-22,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10216,252200.0,APR-822187
+TRX-00564,2026-01-22,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10492,74500.0,APR-748935
+TRX-00565,2026-01-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10123,389000.0,APR-515635
+TRX-00566,2026-01-23,Jua Meter Technologies,Commercial Services,Water meters,INV-10572,202100.0,APR-107755
+TRX-00567,2026-01-23,Neema Office Mart,Finance & Administration,Office supplies,INV-10904,34500.0,APR-378733
+TRX-00568,2026-01-23,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10187,527600.0,APR-921203
+TRX-00569,2026-01-27,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10796,717300.0,APR-746257
+TRX-00570,2026-01-28,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10237,117900.0,APR-542739
+TRX-00571,2026-01-28,Jua Meter Technologies,Commercial Services,Water meters,INV-10903,261300.0,APR-184689
+TRX-00572,2026-01-28,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10363,428500.0,APR-133973
+TRX-00573,2026-01-28,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10550,515300.0,APR-439061
+TRX-00574,2026-01-29,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10593,482800.0,APR-390216
+TRX-00575,2026-01-29,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10971,611500.0,APR-636788
+TRX-00576,2026-01-29,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10357,131700.0,APR-994169
+TRX-00577,2026-01-29,Neema Office Mart,Finance & Administration,Office supplies,INV-10031,35400.0,APR-376941
+TRX-00578,2026-01-29,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10045,158000.0,APR-468983
+TRX-00579,2026-01-30,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10347,308200.0,APR-429834
+TRX-00580,2026-01-30,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10054,97100.0,APR-528558
+TRX-00581,2026-01-30,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10534,584200.0,APR-645847
+TRX-00582,2026-01-30,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10727,562600.0,APR-632171
+TRX-00583,2026-01-30,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10509,218800.0,APR-819193
+TRX-00584,2026-01-30,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10119,315600.0,APR-422805
+TRX-00585,2026-02-02,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10910,274500.0,APR-231792
+TRX-00586,2026-02-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10143,183200.0,APR-890331
+TRX-00587,2026-02-03,Digitech Nakuru Ltd,ICT,IT equipment,INV-10396,157700.0,APR-160034
+TRX-00588,2026-02-03,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10130,479500.0,APR-702052
+TRX-00589,2026-02-04,Digitech Nakuru Ltd,ICT,IT equipment,INV-10948,89200.0,APR-204539
+TRX-00590,2026-02-04,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10541,165400.0,APR-908307
+TRX-00591,2026-02-05,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10342,126100.0,APR-763762
+TRX-00592,2026-02-05,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10820,331500.0,APR-226197
+TRX-00593,2026-02-05,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10732,399700.0,APR-599248
+TRX-00594,2026-02-05,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10477,287400.0,APR-871173
+TRX-00595,2026-02-06,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10244,203800.0,APR-944923
+TRX-00596,2026-02-06,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10688,59600.0,APR-450417
+TRX-00597,2026-02-06,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10146,105900.0,APR-482481
+TRX-00598,2026-02-06,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10743,526800.0,APR-646851
+TRX-00599,2026-02-06,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10299,294700.0,APR-692632
+TRX-00600,2026-02-09,Neema Office Mart,Finance & Administration,Office supplies,INV-10781,25400.0,APR-988027
+TRX-00601,2026-02-09,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10924,367500.0,APR-209561
+TRX-00602,2026-02-09,Digitech Nakuru Ltd,ICT,IT equipment,INV-10911,142100.0,APR-111694
+TRX-00603,2026-02-09,Digitech Nakuru Ltd,ICT,IT equipment,INV-10507,160500.0,APR-160440
+TRX-00604,2026-02-10,Jua Meter Technologies,Commercial Services,Water meters,INV-10536,235400.0,APR-138857
+TRX-00605,2026-02-10,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10133,493600.0,APR-922084
+TRX-00606,2026-02-10,Neema Office Mart,Finance & Administration,Office supplies,INV-10816,69100.0,APR-350395
+TRX-00607,2026-02-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10091,67000.0,APR-332714
+TRX-00608,2026-02-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10086,83700.0,APR-951920
+TRX-00609,2026-02-11,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10335,304800.0,APR-648448
+TRX-00610,2026-02-11,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10280,417500.0,APR-783969
+TRX-00611,2026-02-11,Jua Meter Technologies,Commercial Services,Water meters,INV-10839,237300.0,APR-371465
+TRX-00612,2026-02-11,Digitech Nakuru Ltd,ICT,IT equipment,INV-10824,99800.0,APR-846298
+TRX-00613,2026-02-11,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10863,314000.0,APR-944562
+TRX-00614,2026-02-12,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10783,366000.0,APR-478074
+TRX-00615,2026-02-12,Digitech Nakuru Ltd,ICT,IT equipment,INV-10333,287500.0,APR-239608
+TRX-00616,2026-02-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10334,278300.0,APR-221571
+TRX-00617,2026-02-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10388,197500.0,APR-260434
+TRX-00618,2026-02-12,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10763,343200.0,APR-380672
+TRX-00619,2026-02-12,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10192,424100.0,APR-393026
+TRX-00620,2026-02-12,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10335,304800.0,APR-648448
+TRX-00621,2026-02-13,Neema Office Mart,Finance & Administration,Office supplies,INV-10602,25800.0,APR-583756
+TRX-00622,2026-02-13,Neema Office Mart,Finance & Administration,Office supplies,INV-10190,56500.0,APR-200963
+TRX-00623,2026-02-13,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10896,293200.0,APR-833621
+TRX-00624,2026-02-13,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10032,424300.0,APR-388441
+TRX-00625,2026-02-13,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10620,124300.0,APR-547624
+TRX-00626,2026-02-16,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10386,55000.0,APR-299443
+TRX-00627,2026-02-16,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10233,193100.0,APR-661243
+TRX-00628,2026-02-16,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10274,72800.0,APR-176547
+TRX-00629,2026-02-17,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10008,521200.0,APR-453634
+TRX-00630,2026-02-17,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10937,496800.0,APR-130920
+TRX-00631,2026-02-18,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10735,51800.0,APR-416269
+TRX-00632,2026-02-18,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10003,167300.0,APR-289575
+TRX-00633,2026-02-18,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10095,474200.0,APR-426090
+TRX-00634,2026-02-19,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10934,82100.0,APR-738933
+TRX-00635,2026-02-19,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10239,848400.0,
+TRX-00636,2026-02-19,Highland Hardware Co,Water Production,Pumps and spares,INV-10843,782800.0,APR-926797
+TRX-00637,2026-02-19,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10836,105700.0,APR-440165
+TRX-00638,2026-02-20,Karatasi Stationers,Finance & Administration,Office supplies,INV-10973,29400.0,APR-221545
+TRX-00639,2026-02-20,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10867,112600.0,APR-268022
+TRX-00640,2026-02-23,Karatasi Stationers,Finance & Administration,Office supplies,INV-10845,22000.0,APR-804553
+TRX-00641,2026-02-23,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10529,192000.0,APR-478199
+TRX-00642,2026-02-23,Karatasi Stationers,Finance & Administration,Office supplies,INV-10872,42000.0,APR-822229
+TRX-00643,2026-02-23,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10902,534300.0,APR-449247
+TRX-00644,2026-02-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10009,243100.0,APR-747607
+TRX-00645,2026-02-24,Digitech Nakuru Ltd,ICT,IT equipment,INV-10072,241700.0,APR-407983
+TRX-00646,2026-02-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10503,193400.0,APR-952742
+TRX-00647,2026-02-24,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10648,99200.0,APR-995998
+TRX-00648,2026-02-24,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10658,280300.0,APR-211969
+TRX-00649,2026-02-24,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10726,378000.0,APR-927197
+TRX-00650,2026-02-25,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10649,421600.0,APR-528069
+TRX-00651,2026-02-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10808,157100.0,APR-972813
+TRX-00652,2026-02-25,Highland Hardware Co,Water Production,Pumps and spares,INV-10046,520200.0,APR-613879
+TRX-00653,2026-02-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10002,129900.0,APR-660437
+TRX-00654,2026-02-25,Neema Office Mart,Finance & Administration,Office supplies,INV-10131,30700.0,APR-193529
+TRX-00655,2026-02-26,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10188,113700.0,APR-556710
+TRX-00656,2026-02-27,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10024,61700.0,APR-117789
+TRX-00657,2026-02-27,Jua Meter Technologies,Commercial Services,Water meters,INV-10695,385400.0,APR-356780
+TRX-00658,2026-02-27,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10184,58000.0,APR-136580
+TRX-00659,2026-02-27,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10595,275600.0,APR-493414
+TRX-00660,2026-03-02,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10487,245300.0,APR-547138
+TRX-00661,2026-03-02,Highland Hardware Co,Water Production,Pumps and spares,INV-10476,292600.0,APR-822565
+TRX-00662,2026-03-03,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10789,359900.0,APR-510622
+TRX-00663,2026-03-03,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10871,368500.0,APR-343549
+TRX-00664,2026-03-03,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10793,251200.0,APR-153991
+TRX-00665,2026-03-03,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10702,271500.0,APR-757486
+TRX-00666,2026-03-03,Neema Office Mart,Finance & Administration,Office supplies,INV-10964,51100.0,APR-815971
+TRX-00667,2026-03-04,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10646,377200.0,
+TRX-00668,2026-03-04,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10257,602000.0,APR-427145
+TRX-00669,2026-03-04,Digitech Nakuru Ltd,ICT,IT equipment,INV-10866,84500.0,APR-739421
+TRX-00670,2026-03-04,Karatasi Stationers,Finance & Administration,Office supplies,INV-10915,33400.0,APR-275353
+TRX-00671,2026-03-04,Highland Hardware Co,Water Production,Pumps and spares,INV-10316,290900.0,APR-845105
+TRX-00672,2026-03-06,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10874,69200.0,APR-327743
+TRX-00673,2026-03-09,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10806,91900.0,APR-392576
+TRX-00674,2026-03-09,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10972,293000.0,APR-396250
+TRX-00675,2026-03-10,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10552,621300.0,APR-881411
+TRX-00676,2026-03-10,Neema Office Mart,Finance & Administration,Office supplies,INV-10409,30600.0,APR-988580
+TRX-00677,2026-03-10,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10111,368200.0,APR-498345
+TRX-00678,2026-03-10,Highland Hardware Co,Water Production,Pumps and spares,INV-10591,339500.0,APR-668465
+TRX-00679,2026-03-10,Highland Hardware Co,Water Production,Pumps and spares,INV-10633,661000.0,APR-114833
+TRX-00680,2026-03-10,Jua Meter Technologies,Commercial Services,Water meters,INV-10958,191300.0,APR-123581
+TRX-00681,2026-03-12,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10043,295100.0,APR-670415
+TRX-00682,2026-03-13,Digitech Nakuru Ltd,ICT,IT equipment,INV-10324,80500.0,APR-411457
+TRX-00683,2026-03-13,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10400,142900.0,APR-571460
+TRX-00684,2026-03-16,Karatasi Stationers,Finance & Administration,Office supplies,INV-10954,21800.0,APR-821213
+TRX-00685,2026-03-16,Neema Office Mart,Finance & Administration,Office supplies,INV-10865,33800.0,APR-153828
+TRX-00686,2026-03-16,Karatasi Stationers,Finance & Administration,Office supplies,INV-10446,30500.0,APR-462890
+TRX-00687,2026-03-16,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10168,245300.0,APR-990257
+TRX-00688,2026-03-16,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10714,121000.0,APR-130521
+TRX-00689,2026-03-16,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10717,225800.0,APR-617764
+TRX-00690,2026-03-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10779,124800.0,APR-214172
+TRX-00691,2026-03-17,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10457,210900.0,APR-742227
+TRX-00692,2026-03-17,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10301,645600.0,APR-607170
+TRX-00693,2026-03-17,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10869,435100.0,APR-690803
+TRX-00694,2026-03-17,Highland Hardware Co,Water Production,Pumps and spares,INV-10532,255200.0,APR-347588
+TRX-00695,2026-03-17,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10893,294300.0,APR-986125
+TRX-00696,2026-03-17,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10528,204200.0,APR-775484
+TRX-00697,2026-03-17,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10883,259300.0,APR-872590
+TRX-00698,2026-03-17,Jua Meter Technologies,Commercial Services,Water meters,INV-10089,207800.0,APR-577464
+TRX-00699,2026-03-17,Highland Hardware Co,Water Production,Pumps and spares,INV-10056,439900.0,APR-240152
+TRX-00700,2026-03-17,Jua Meter Technologies,Commercial Services,Water meters,INV-10310,252200.0,APR-434417
+TRX-00701,2026-03-17,Karatasi Stationers,Finance & Administration,Office supplies,INV-10387,26600.0,APR-192517
+TRX-00702,2026-03-18,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10078,168700.0,APR-470430
+TRX-00703,2026-03-18,Digitech Nakuru Ltd,ICT,IT equipment,INV-10197,93900.0,APR-943001
+TRX-00704,2026-03-18,Jua Meter Technologies,Commercial Services,Water meters,INV-10677,232800.0,APR-744959
+TRX-00705,2026-03-19,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10920,473100.0,APR-951562
+TRX-00706,2026-03-19,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10203,309900.0,APR-638094
+TRX-00707,2026-03-19,Jua Meter Technologies,Commercial Services,Water meters,INV-10817,455500.0,APR-645624
+TRX-00708,2026-03-20,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10359,497400.0,APR-390191
+TRX-00709,2026-03-23,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10380,261800.0,APR-639483
+TRX-00710,2026-03-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10976,369100.0,APR-692684
+TRX-00711,2026-03-24,Karatasi Stationers,Finance & Administration,Office supplies,INV-10404,25900.0,APR-568945
+TRX-00712,2026-03-24,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10282,280800.0,APR-497100
+TRX-00713,2026-03-24,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10942,612000.0,APR-314141
+TRX-00714,2026-03-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10202,397100.0,APR-633660
+TRX-00715,2026-03-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10405,81000.0,APR-952172
+TRX-00716,2026-03-25,Jua Meter Technologies,Commercial Services,Water meters,INV-10383,394800.0,APR-141366
+TRX-00717,2026-03-25,Highland Hardware Co,Water Production,Pumps and spares,INV-10659,198400.0,APR-433205
+TRX-00718,2026-03-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10505,62100.0,APR-595951
+TRX-00719,2026-03-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10798,65200.0,APR-922849
+TRX-00720,2026-03-26,Neema Office Mart,Finance & Administration,Office supplies,INV-10264,40000.0,APR-248329
+TRX-00721,2026-03-26,Jua Meter Technologies,Commercial Services,Water meters,INV-10753,327600.0,APR-320633
+TRX-00722,2026-03-26,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10289,386600.0,APR-710173
+TRX-00723,2026-03-27,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10833,66500.0,APR-526817
+TRX-00724,2026-03-27,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10984,367100.0,APR-934236
+TRX-00725,2026-03-27,Neema Office Mart,Finance & Administration,Office supplies,INV-10809,36000.0,APR-934249
+TRX-00726,2026-03-27,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10739,640700.0,APR-989601
+TRX-00727,2026-03-30,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10088,661800.0,APR-433930
+TRX-00728,2026-03-30,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10818,522900.0,APR-967144
+TRX-00729,2026-03-30,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10547,439100.0,APR-457642
+TRX-00730,2026-03-30,Highland Hardware Co,Water Production,Pumps and spares,INV-10311,681300.0,APR-578451
+TRX-00731,2026-03-30,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10455,343400.0,APR-217676
+TRX-00732,2026-03-30,Digitech Nakuru Ltd,ICT,IT equipment,INV-10041,121000.0,APR-309856
+TRX-00733,2026-03-31,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10215,89700.0,APR-905218
+TRX-00734,2026-03-31,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10771,194400.0,APR-115156
+TRX-00735,2026-03-31,Digitech Nakuru Ltd,ICT,IT equipment,INV-10828,117300.0,APR-385708
+TRX-00736,2026-03-31,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10066,253900.0,APR-821249
+TRX-00737,2026-03-31,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10015,251900.0,APR-992625
+TRX-00738,2026-03-31,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10016,515400.0,APR-425066
+TRX-00739,2026-04-01,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10077,95100.0,APR-553760
+TRX-00740,2026-04-01,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10412,457700.0,APR-560324
+TRX-00741,2026-04-01,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10220,173200.0,APR-821987
+TRX-00742,2026-04-01,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10478,435600.0,APR-866612
+TRX-00743,2026-04-01,Karatasi Stationers,Finance & Administration,Office supplies,INV-10005,21700.0,APR-352575
+TRX-00744,2026-04-01,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10267,435900.0,APR-188009
+TRX-00745,2026-04-01,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10330,72400.0,APR-685439
+TRX-00746,2026-04-02,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10092,268100.0,APR-843949
+TRX-00747,2026-04-02,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10354,176700.0,APR-864756
+TRX-00748,2026-04-02,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10538,121700.0,APR-524475
+TRX-00749,2026-04-02,Neema Office Mart,Finance & Administration,Office supplies,INV-10576,32800.0,APR-423283
+TRX-00750,2026-04-03,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10219,263600.0,APR-737341
+TRX-00751,2026-04-03,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10736,228100.0,APR-742124
+TRX-00752,2026-04-06,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10932,336100.0,APR-956387
+TRX-00753,2026-04-06,Neema Office Mart,Finance & Administration,Office supplies,INV-10430,38900.0,APR-356326
+TRX-00754,2026-04-06,Karatasi Stationers,Finance & Administration,Office supplies,INV-10232,55400.0,APR-937002
+TRX-00755,2026-04-06,Neema Office Mart,Finance & Administration,Office supplies,INV-10719,27500.0,APR-424508
+TRX-00756,2026-04-06,Karatasi Stationers,Finance & Administration,Office supplies,INV-10177,31300.0,APR-876293
+TRX-00757,2026-04-06,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10589,371000.0,APR-187240
+TRX-00758,2026-04-06,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10588,257600.0,APR-776022
+TRX-00759,2026-04-06,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10042,58700.0,APR-532546
+TRX-00760,2026-04-07,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10348,339100.0,APR-760119
+TRX-00761,2026-04-08,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10721,321800.0,APR-951358
+TRX-00762,2026-04-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10629,80800.0,APR-490820
+TRX-00763,2026-04-08,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10470,436300.0,APR-788280
+TRX-00764,2026-04-08,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10122,589200.0,APR-972372
+TRX-00765,2026-04-08,Digitech Nakuru Ltd,ICT,IT equipment,INV-10193,120800.0,APR-480714
+TRX-00766,2026-04-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10097,520500.0,APR-855850
+TRX-00767,2026-04-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10615,67300.0,APR-822433
+TRX-00768,2026-04-09,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10603,105200.0,APR-859821
+TRX-00769,2026-04-09,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10255,107100.0,APR-620939
+TRX-00770,2026-04-09,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10888,204000.0,APR-949362
+TRX-00771,2026-04-09,Jua Meter Technologies,Commercial Services,Water meters,INV-10321,243200.0,APR-468398
+TRX-00772,2026-04-10,Neema Office Mart,Finance & Administration,Office supplies,INV-10180,27700.0,APR-501465
+TRX-00773,2026-04-10,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10308,152400.0,APR-321129
+TRX-00774,2026-04-11,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10289,386600.0,APR-710173
+TRX-00775,2026-04-13,Digitech Nakuru Ltd,ICT,IT equipment,INV-10407,98200.0,APR-317529
+TRX-00776,2026-04-14,Neema Office Mart,Finance & Administration,Office supplies,INV-10540,38200.0,APR-363500
+TRX-00777,2026-04-14,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10064,499700.0,APR-848907
+TRX-00778,2026-04-14,Jua Meter Technologies,Commercial Services,Water meters,INV-10950,311100.0,APR-654974
+TRX-00779,2026-04-15,Neema Office Mart,Finance & Administration,Office supplies,INV-10142,23300.0,APR-937981
+TRX-00780,2026-04-15,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10153,411700.0,APR-623089
+TRX-00781,2026-04-15,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10170,319500.0,APR-278142
+TRX-00782,2026-04-16,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10434,622200.0,APR-271063
+TRX-00783,2026-04-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10290,148900.0,APR-269677
+TRX-00784,2026-04-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10520,161000.0,APR-739868
+TRX-00785,2026-04-17,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10724,586600.0,APR-882714
+TRX-00786,2026-04-17,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10716,431900.0,APR-331205
+TRX-00787,2026-04-17,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10189,161700.0,APR-656009
+TRX-00788,2026-04-17,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10522,521800.0,APR-499345
+TRX-00789,2026-04-17,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10007,86000.0,APR-808871
+TRX-00790,2026-04-17,Jua Meter Technologies,Commercial Services,Water meters,INV-10327,151600.0,APR-857862
+TRX-00791,2026-04-20,Digitech Nakuru Ltd,ICT,IT equipment,INV-10927,77000.0,APR-828854
+TRX-00792,2026-04-20,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10700,249500.0,APR-949349
+TRX-00793,2026-04-20,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10107,218100.0,
+TRX-00794,2026-04-21,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10114,189000.0,APR-253306
+TRX-00795,2026-04-21,Jua Meter Technologies,Commercial Services,Water meters,INV-10355,264100.0,APR-301550
+TRX-00796,2026-04-21,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10116,72000.0,APR-523152
+TRX-00797,2026-04-21,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10961,392900.0,APR-268909
+TRX-00798,2026-04-21,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10025,235000.0,APR-945757
+TRX-00799,2026-04-22,Karatasi Stationers,Finance & Administration,Office supplies,INV-10913,65200.0,APR-783932
+TRX-00800,2026-04-23,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10252,280300.0,APR-311730
+TRX-00801,2026-04-23,Digitech Nakuru Ltd,ICT,IT equipment,INV-10703,93000.0,APR-119570
+TRX-00802,2026-04-23,Karatasi Stationers,Finance & Administration,Office supplies,INV-10764,33700.0,
+TRX-00803,2026-04-24,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10814,354400.0,APR-688514
+TRX-00804,2026-04-24,Highland Hardware Co,Water Production,Pumps and spares,INV-10858,494500.0,APR-936903
+TRX-00805,2026-04-24,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10075,264300.0,APR-183480
+TRX-00806,2026-04-24,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10490,91900.0,APR-625745
+TRX-00807,2026-04-24,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10619,368200.0,APR-548739
+TRX-00808,2026-04-24,Jua Meter Technologies,Commercial Services,Water meters,INV-10303,261800.0,APR-878589
+TRX-00809,2026-04-27,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10790,452000.0,APR-889629
+TRX-00810,2026-04-27,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10284,323400.0,APR-774416
+TRX-00811,2026-04-27,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10226,667800.0,APR-316677
+TRX-00812,2026-04-27,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10198,158000.0,APR-577970
+TRX-00813,2026-04-27,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10206,365700.0,APR-683364
+TRX-00814,2026-04-28,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10650,192300.0,APR-590683
+TRX-00815,2026-04-28,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10545,298400.0,APR-858396
+TRX-00816,2026-04-28,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10607,323600.0,APR-634110
+TRX-00817,2026-04-28,Digitech Nakuru Ltd,ICT,IT equipment,INV-10542,136400.0,APR-170868
+TRX-00818,2026-04-29,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10000,63200.0,APR-603235
+TRX-00819,2026-04-29,Jua Meter Technologies,Commercial Services,Water meters,INV-10621,199000.0,APR-860607
+TRX-00820,2026-04-29,Neema Office Mart,Finance & Administration,Office supplies,INV-10223,30900.0,APR-480527
+TRX-00821,2026-04-30,Neema Office Mart,Finance & Administration,Office supplies,INV-10181,28900.0,APR-383697
+TRX-00822,2026-04-30,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10235,81900.0,APR-422914
+TRX-00823,2026-04-30,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10800,78700.0,APR-991150
+TRX-00824,2026-04-30,Digitech Nakuru Ltd,ICT,IT equipment,INV-10166,153000.0,APR-749951
+TRX-00825,2026-04-30,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10769,516000.0,APR-686215
+TRX-00826,2026-05-01,Neema Office Mart,Finance & Administration,Office supplies,INV-10598,30000.0,APR-533844
+TRX-00827,2026-05-01,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10939,411100.0,APR-223037
+TRX-00828,2026-05-01,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10626,62700.0,APR-231248
+TRX-00829,2026-05-03,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10490,91900.0,APR-625745
+TRX-00830,2026-05-04,Neema Office Mart,Finance & Administration,Office supplies,INV-10099,45500.0,APR-406047
+TRX-00831,2026-05-04,Digitech Nakuru Ltd,ICT,IT equipment,INV-10304,176500.0,APR-456792
+TRX-00832,2026-05-05,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10712,99000.0,APR-243725
+TRX-00833,2026-05-05,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10681,330000.0,APR-993787
+TRX-00834,2026-05-06,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10397,96400.0,APR-652444
+TRX-00835,2026-05-06,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10374,171700.0,APR-239857
+TRX-00836,2026-05-06,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10956,58100.0,APR-555825
+TRX-00837,2026-05-06,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10241,161500.0,APR-995340
+TRX-00838,2026-05-07,Karatasi Stationers,Finance & Administration,Office supplies,INV-10694,28900.0,APR-238142
+TRX-00839,2026-05-07,Highland Hardware Co,Water Production,Pumps and spares,INV-10071,1641000.0,APR-404278
+TRX-00840,2026-05-07,Highland Hardware Co,Water Production,Pumps and spares,INV-10110,549800.0,APR-778843
+TRX-00841,2026-05-07,Jua Meter Technologies,Commercial Services,Water meters,INV-10277,105700.0,APR-165231
+TRX-00842,2026-05-08,Jua Meter Technologies,Commercial Services,Water meters,INV-10037,306500.0,APR-590093
+TRX-00843,2026-05-08,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10287,274500.0,APR-964904
+TRX-00844,2026-05-08,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10657,294600.0,APR-802192
+TRX-00845,2026-05-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10208,784600.0,APR-667958
+TRX-00846,2026-05-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10975,372000.0,APR-246860
+TRX-00847,2026-05-11,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10443,341200.0,APR-503426
+TRX-00848,2026-05-11,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10668,317500.0,APR-840760
+TRX-00849,2026-05-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10104,74000.0,APR-388357
+TRX-00850,2026-05-11,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10406,186400.0,APR-440380
+TRX-00851,2026-05-11,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10231,194200.0,APR-585399
+TRX-00852,2026-05-11,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10956,58100.0,APR-555825
+TRX-00853,2026-05-11,Highland Hardware Co,Water Production,Pumps and spares,INV-10026,244800.0,APR-322012
+TRX-00854,2026-05-11,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10970,216100.0,APR-347534
+TRX-00855,2026-05-12,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10609,317200.0,APR-750987
+TRX-00856,2026-05-12,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10846,575800.0,APR-278004
+TRX-00857,2026-05-12,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10568,419400.0,APR-825630
+TRX-00858,2026-05-12,Jua Meter Technologies,Commercial Services,Water meters,INV-10899,265400.0,APR-617969
+TRX-00859,2026-05-13,Digitech Nakuru Ltd,ICT,IT equipment,INV-10279,84800.0,APR-189067
+TRX-00860,2026-05-13,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10305,201900.0,APR-572298
+TRX-00861,2026-05-13,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10306,372600.0,APR-771460
+TRX-00862,2026-05-13,Karatasi Stationers,Finance & Administration,Office supplies,INV-10527,36900.0,APR-132787
+TRX-00863,2026-05-13,Highland Hardware Co,Water Production,Pumps and spares,INV-10525,267500.0,APR-666052
+TRX-00864,2026-05-13,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10854,238200.0,APR-916125
+TRX-00865,2026-05-13,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10172,164800.0,APR-737058
+TRX-00866,2026-05-14,Karatasi Stationers,Finance & Administration,Office supplies,INV-10381,45200.0,APR-928861
+TRX-00867,2026-05-14,Digitech Nakuru Ltd,ICT,IT equipment,INV-10539,85900.0,APR-492522
+TRX-00868,2026-05-14,Jua Meter Technologies,Commercial Services,Water meters,INV-10569,401500.0,APR-616911
+TRX-00869,2026-05-14,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10788,76400.0,APR-237155
+TRX-00870,2026-05-18,Digitech Nakuru Ltd,ICT,IT equipment,INV-10773,114400.0,
+TRX-00871,2026-05-18,Highland Hardware Co,Water Production,Pumps and spares,INV-10148,276300.0,APR-162011
+TRX-00872,2026-05-18,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10752,159000.0,APR-935940
+TRX-00873,2026-05-18,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10068,370100.0,APR-186485
+TRX-00874,2026-05-18,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10481,301900.0,APR-343306
+TRX-00875,2026-05-19,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10322,259800.0,APR-674620
+TRX-00876,2026-05-19,Jua Meter Technologies,Commercial Services,Water meters,INV-10965,225500.0,APR-796464
+TRX-00877,2026-05-19,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10055,58200.0,APR-697107
+TRX-00878,2026-05-19,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10797,146900.0,
+TRX-00879,2026-05-19,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10780,549100.0,APR-680911
+TRX-00880,2026-05-20,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10674,434200.0,APR-667136
+TRX-00881,2026-05-20,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10638,126400.0,APR-499867
+TRX-00882,2026-05-20,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10558,278300.0,APR-761487
+TRX-00883,2026-05-20,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10055,58200.0,APR-697107
+TRX-00884,2026-05-20,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10731,409200.0,APR-143987
+TRX-00885,2026-05-21,Karatasi Stationers,Finance & Administration,Office supplies,INV-10966,17900.0,APR-905128
+TRX-00886,2026-05-21,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10098,597600.0,APR-522959
+TRX-00887,2026-05-21,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10829,490200.0,
+TRX-00888,2026-05-25,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10530,165300.0,APR-378479
+TRX-00889,2026-05-25,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10506,331300.0,APR-327976
+TRX-00890,2026-05-25,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10379,78000.0,APR-226868
+TRX-00891,2026-05-25,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10259,460700.0,APR-790857
+TRX-00892,2026-05-25,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10176,537600.0,APR-974622
+TRX-00893,2026-05-26,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10378,380100.0,APR-594543
+TRX-00894,2026-05-26,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10207,91300.0,APR-273780
+TRX-00895,2026-05-27,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10020,93000.0,APR-477370
+TRX-00896,2026-05-27,Neema Office Mart,Finance & Administration,Office supplies,INV-10456,18600.0,
+TRX-00897,2026-05-28,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10634,453200.0,APR-228961
+TRX-00898,2026-05-28,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10331,229700.0,APR-365516
+TRX-00899,2026-05-28,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10165,450600.0,APR-104262
+TRX-00900,2026-05-29,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10805,210300.0,APR-566090
+TRX-00901,2026-05-29,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10627,320300.0,APR-416330
+TRX-00902,2026-05-29,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10029,109700.0,APR-964521
+TRX-00903,2026-05-29,Jua Meter Technologies,Commercial Services,Water meters,INV-10288,374700.0,APR-796866
+TRX-00904,2026-05-29,Highland Hardware Co,Water Production,Pumps and spares,INV-10977,486300.0,APR-509432
+TRX-00905,2026-05-29,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10686,528800.0,APR-264874
+TRX-00906,2026-06-01,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10084,420200.0,APR-957677
+TRX-00907,2026-06-01,Karatasi Stationers,Finance & Administration,Office supplies,INV-10292,23800.0,APR-985765
+TRX-00908,2026-06-01,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10482,461500.0,
+TRX-00909,2026-06-01,Neema Office Mart,Finance & Administration,Office supplies,INV-10612,34800.0,APR-987127
+TRX-00910,2026-06-02,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10905,108100.0,APR-925011
+TRX-00911,2026-06-02,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10617,342000.0,APR-895298
+TRX-00912,2026-06-02,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10680,522500.0,APR-252902
+TRX-00913,2026-06-02,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10373,264000.0,APR-120009
+TRX-00914,2026-06-02,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10344,145200.0,APR-544155
+TRX-00915,2026-06-02,Neema Office Mart,Finance & Administration,Office supplies,INV-10710,24600.0,APR-700823
+TRX-00916,2026-06-02,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10787,194200.0,APR-611029
+TRX-00917,2026-06-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10489,511000.0,APR-304056
+TRX-00918,2026-06-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10121,357900.0,APR-939500
+TRX-00919,2026-06-03,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10004,404200.0,APR-494190
+TRX-00920,2026-06-03,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10474,306300.0,APR-132668
+TRX-00921,2026-06-03,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10132,383100.0,APR-621079
+TRX-00922,2026-06-04,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10402,66500.0,APR-121001
+TRX-00923,2026-06-04,Karatasi Stationers,Finance & Administration,Office supplies,INV-10341,37700.0,APR-677839
+TRX-00924,2026-06-04,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10441,212400.0,APR-552171
+TRX-00925,2026-06-04,Neema Office Mart,Finance & Administration,Office supplies,INV-10590,41800.0,APR-150028
+TRX-00926,2026-06-04,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10461,248400.0,APR-338116
+TRX-00927,2026-06-04,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10210,70500.0,APR-639161
+TRX-00928,2026-06-05,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10949,338900.0,APR-943214
+TRX-00929,2026-06-05,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10186,285600.0,APR-233734
+TRX-00930,2026-06-08,Jua Meter Technologies,Commercial Services,Water meters,INV-10137,238100.0,APR-397644
+TRX-00931,2026-06-08,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10933,60200.0,APR-255963
+TRX-00932,2026-06-08,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10065,509900.0,APR-311700
+TRX-00933,2026-06-08,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10036,300700.0,APR-868585
+TRX-00934,2026-06-09,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10350,374800.0,
+TRX-00935,2026-06-09,Jua Meter Technologies,Commercial Services,Water meters,INV-10323,200300.0,APR-741474
+TRX-00936,2026-06-09,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10981,119200.0,APR-228432
+TRX-00937,2026-06-09,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10512,509000.0,APR-520654
+TRX-00938,2026-06-10,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10174,318100.0,APR-214241
+TRX-00939,2026-06-10,Karatasi Stationers,Finance & Administration,Office supplies,INV-10462,17500.0,APR-402063
+TRX-00940,2026-06-10,Highland Hardware Co,Water Production,Pumps and spares,INV-10728,329100.0,APR-500738
+TRX-00941,2026-06-11,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10831,494900.0,APR-182403
+TRX-00942,2026-06-11,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10017,665400.0,APR-429701
+TRX-00943,2026-06-11,Digitech Nakuru Ltd,ICT,IT equipment,INV-10631,131700.0,
+TRX-00944,2026-06-11,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10510,422600.0,APR-773662
+TRX-00945,2026-06-11,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10555,421000.0,APR-101391
+TRX-00946,2026-06-11,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10926,319800.0,APR-348336
+TRX-00947,2026-06-11,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10300,56200.0,APR-926080
+TRX-00948,2026-06-12,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10864,312900.0,APR-275877
+TRX-00949,2026-06-12,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10415,228100.0,APR-685714
+TRX-00950,2026-06-12,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10328,289800.0,APR-893321
+TRX-00951,2026-06-15,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10537,194800.0,APR-381812
+TRX-00952,2026-06-15,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10919,481500.0,APR-356377
+TRX-00953,2026-06-15,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10803,422600.0,APR-887764
+TRX-00954,2026-06-15,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10944,183600.0,APR-219060
+TRX-00955,2026-06-16,Digitech Nakuru Ltd,ICT,IT equipment,INV-10433,142000.0,APR-592288
+TRX-00956,2026-06-16,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10162,216700.0,APR-136359
+TRX-00957,2026-06-17,Jua Meter Technologies,Commercial Services,Water meters,INV-10171,382100.0,APR-706543
+TRX-00958,2026-06-17,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10080,112100.0,APR-403522
+TRX-00959,2026-06-17,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10035,230300.0,APR-258815
+TRX-00960,2026-06-18,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10488,336000.0,APR-854322
+TRX-00961,2026-06-18,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10127,369900.0,APR-802446
+TRX-00962,2026-06-18,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10345,54400.0,APR-630071
+TRX-00963,2026-06-19,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10706,48900.0,APR-322530
+TRX-00964,2026-06-19,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10480,319600.0,APR-143448
+TRX-00965,2026-06-19,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10925,297900.0,APR-597711
+TRX-00966,2026-06-22,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10158,119600.0,APR-172661
+TRX-00967,2026-06-22,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10442,92700.0,APR-753432
+TRX-00968,2026-06-22,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10085,255700.0,APR-885572
+TRX-00969,2026-06-22,Safi Sanitation Services,Sewerage Services,Sewer works,INV-10488,336000.0,APR-854322
+TRX-00970,2026-06-22,Jua Meter Technologies,Commercial Services,Water meters,INV-10061,370700.0,APR-367279
+TRX-00971,2026-06-22,Pwani Plumbing Supplies,Distribution & Maintenance,Pipes and fittings,INV-10183,262700.0,APR-296833
+TRX-00972,2026-06-23,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10250,82800.0,APR-792466
+TRX-00973,2026-06-23,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10297,111200.0,APR-895175
+TRX-00974,2026-06-23,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10767,383800.0,APR-293211
+TRX-00975,2026-06-23,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10053,90100.0,APR-162676
+TRX-00976,2026-06-23,Jua Meter Technologies,Commercial Services,Water meters,INV-10437,302200.0,APR-116759
+TRX-00977,2026-06-24,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10432,75300.0,APR-138111
+TRX-00978,2026-06-24,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10204,377300.0,APR-522104
+TRX-00979,2026-06-24,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10118,547200.0,APR-127947
+TRX-00980,2026-06-25,Highland Hardware Co,Distribution & Maintenance,Pipes and fittings,INV-10699,356200.0,APR-887364
+TRX-00981,2026-06-25,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10362,388000.0,APR-986541
+TRX-00982,2026-06-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10013,162200.0,APR-861405
+TRX-00983,2026-06-25,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10548,183800.0,APR-288063
+TRX-00984,2026-06-25,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10138,126800.0,APR-152443
+TRX-00985,2026-06-25,Digitech Nakuru Ltd,ICT,IT equipment,INV-10294,101900.0,APR-637643
+TRX-00986,2026-06-25,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10014,393000.0,APR-771761
+TRX-00987,2026-06-25,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10439,376300.0,APR-141271
+TRX-00988,2026-06-26,Rift Chemicals Ltd,Water Production,Treatment chemicals,INV-10059,410300.0,APR-999478
+TRX-00989,2026-06-26,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10618,544100.0,APR-772036
+TRX-00990,2026-06-26,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10678,493400.0,APR-338333
+TRX-00991,2026-06-26,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10159,88200.0,APR-423833
+TRX-00992,2026-06-26,Mara Pipeworks Ltd,Distribution & Maintenance,Pipes and fittings,INV-10898,492900.0,APR-231435
+TRX-00993,2026-06-26,Karatasi Stationers,Finance & Administration,Office supplies,INV-10319,36200.0,APR-166651
+TRX-00994,2026-06-29,Tujenge Civil Contractors,Sewerage Services,Sewer works,INV-10881,513300.0,APR-157297
+TRX-00995,2026-06-29,Digitech Nakuru Ltd,ICT,IT equipment,INV-10245,157700.0,APR-601301
+TRX-00996,2026-06-29,Savanna Industrial Supplies,Water Production,Treatment chemicals,INV-10258,636900.0,APR-134779
+TRX-00997,2026-06-29,Barabara Fuel Depot,Transport,Vehicle fuel and repair,INV-10673,159100.0,APR-849972
+TRX-00998,2026-06-30,Kilima Pumps & Motors,Water Production,Pumps and spares,INV-10785,330000.0,APR-441212
+TRX-00999,2026-06-30,Karatasi Stationers,Finance & Administration,Office supplies,INV-10234,32200.0,APR-652164
+TRX-01000,2026-06-30,Umoja Auto Garage,Transport,Vehicle fuel and repair,INV-10500,149800.0,APR-509816
